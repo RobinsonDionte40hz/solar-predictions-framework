@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T18:27:04.867013+00:00",
+  "timestamp": "2026-11-28T19:25:33.627801+00:00",
   "prediction": {
     "expected_m": 0.6,
     "m_range": [
@@ -40,15 +40,15 @@
   },
   "f107": 133.0,
   "hardness": {
-    "ratio": 0.00248,
+    "ratio": 0.0025,
     "state": "depleted",
     "pattern": "BUILDING",
     "thermalization_index": 0.0,
-    "trend": 0.7944
+    "trend": 0.3529
   },
   "production": {
     "avg_m_per_day": 0.0,
-    "avg_c_per_day": 0.5,
+    "avg_c_per_day": 0.6,
     "trend": "STABLE",
     "recent_3d": [
       0,
@@ -68,11 +68,11 @@
   "region_predictions": [
     {
       "number": "4585",
-      "area": 70,
+      "area": 80,
       "mag_class": "B",
       "longitude": -21,
       "latitude": 10,
-      "spots": 7,
+      "spots": 6,
       "position_factor": 0.953,
       "position_tomorrow": 0.876,
       "improving": false,
@@ -88,7 +88,7 @@
     },
     {
       "number": "4584",
-      "area": 60,
+      "area": 90,
       "mag_class": "B",
       "longitude": 55,
       "latitude": -10,
@@ -112,7 +112,7 @@
       "mag_class": "B",
       "longitude": 19,
       "latitude": 5,
-      "spots": 5,
+      "spots": 7,
       "position_factor": 0.962,
       "position_tomorrow": 0.996,
       "improving": true,
@@ -168,19 +168,13 @@
     }
   ],
   "xray": {
-    "flux": 4.311179679916677e-07,
-    "class": "B4.3",
-    "time": "2026-11-28T18:21:00Z"
+    "flux": 4.567409632727504e-07,
+    "class": "B4.6",
+    "time": "2026-11-28T19:20:00Z"
   },
   "solar_wind": null,
   "imf": null,
   "flare_counts": {
-    "2026-11-21": {
-      "B": 1,
-      "C": 0,
-      "M": 0,
-      "X": 0
-    },
     "2026-11-22": {
       "B": 2,
       "C": 0,
@@ -251,13 +245,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 4.311179679916677e-07
+    "flux": 4.567409632727504e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.21610236167907715
+      "flux": 0.1853925585746765
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -304,7 +298,7 @@
           6,
           48
         ],
-        "hardness_ratio": 0.00248,
+        "hardness_ratio": 0.0025,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "BUILDING",
