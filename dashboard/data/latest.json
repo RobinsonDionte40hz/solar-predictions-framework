@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T21:25:28.314140+00:00",
+  "timestamp": "2026-11-30T22:27:14.528465+00:00",
   "prediction": {
     "expected_m": 0.5,
     "m_range": [
@@ -40,11 +40,11 @@
   },
   "f107": 119.0,
   "hardness": {
-    "ratio": 0.00318,
+    "ratio": 0.00317,
     "state": "depleted",
     "pattern": "SOFTENING",
     "thermalization_index": 0.0,
-    "trend": -0.7957
+    "trend": -0.8722
   },
   "production": {
     "avg_m_per_day": 0.0,
@@ -80,7 +80,7 @@
       "raw_capacity": 0.16,
       "growth_bonus": 1.0,
       "weighted_capacity": 0.1466,
-      "share": 0.365,
+      "share": 0.3649,
       "is_dominant": false,
       "expected_m_contribution": 0.18,
       "m_probability": 0.167,
@@ -100,7 +100,7 @@
       "raw_capacity": 0.16,
       "growth_bonus": 1.0,
       "weighted_capacity": 0.1208,
-      "share": 0.3008,
+      "share": 0.3006,
       "is_dominant": false,
       "expected_m_contribution": 0.15,
       "m_probability": 0.14,
@@ -110,17 +110,17 @@
       "number": "4583",
       "area": 50,
       "mag_class": "B",
-      "longitude": -9,
-      "latitude": 5,
-      "spots": 8,
-      "position_factor": 0.991,
-      "position_tomorrow": 0.948,
+      "longitude": -8,
+      "latitude": 6,
+      "spots": 12,
+      "position_factor": 0.993,
+      "position_tomorrow": 0.952,
       "improving": false,
       "growth_rate": 0.0,
       "raw_capacity": 0.1,
       "growth_bonus": 1.0,
-      "weighted_capacity": 0.0991,
-      "share": 0.2468,
+      "weighted_capacity": 0.0993,
+      "share": 0.2471,
       "is_dominant": false,
       "expected_m_contribution": 0.12,
       "m_probability": 0.116,
@@ -148,9 +148,9 @@
     }
   ],
   "xray": {
-    "flux": 3.1211146733767237e-07,
-    "class": "B3.1",
-    "time": "2026-11-30T21:20:00Z"
+    "flux": 3.186390529208438e-07,
+    "class": "B3.2",
+    "time": "2026-11-30T22:21:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -231,13 +231,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 3.1211146733767237e-07
+    "flux": 3.186390529208438e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.1999436616897583
+      "flux": 0.20961987972259521
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -284,7 +284,7 @@
           4,
           24
         ],
-        "hardness_ratio": 0.00318,
+        "hardness_ratio": 0.00317,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "SOFTENING",
