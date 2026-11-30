@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T22:27:14.528465+00:00",
+  "timestamp": "2026-11-30T23:25:38.470358+00:00",
   "prediction": {
     "expected_m": 0.5,
     "m_range": [
@@ -40,15 +40,15 @@
   },
   "f107": 119.0,
   "hardness": {
-    "ratio": 0.00317,
+    "ratio": 0.00313,
     "state": "depleted",
     "pattern": "SOFTENING",
     "thermalization_index": 0.0,
-    "trend": -0.8722
+    "trend": -0.8662
   },
   "production": {
     "avg_m_per_day": 0.0,
-    "avg_c_per_day": 0.5,
+    "avg_c_per_day": 0.6,
     "trend": "STABLE",
     "recent_3d": [
       0,
@@ -70,28 +70,28 @@
       "number": "4584",
       "area": 90,
       "mag_class": "B",
-      "longitude": 28,
-      "latitude": -8,
-      "spots": 8,
-      "position_factor": 0.917,
-      "position_tomorrow": 0.977,
+      "longitude": 29,
+      "latitude": -11,
+      "spots": 13,
+      "position_factor": 0.91,
+      "position_tomorrow": 0.973,
       "improving": true,
       "growth_rate": 0.0,
       "raw_capacity": 0.16,
       "growth_bonus": 1.0,
-      "weighted_capacity": 0.1466,
-      "share": 0.3649,
+      "weighted_capacity": 0.1457,
+      "share": 0.3634,
       "is_dominant": false,
       "expected_m_contribution": 0.18,
-      "m_probability": 0.167,
-      "x_probability": 0.0139
+      "m_probability": 0.166,
+      "x_probability": 0.0138
     },
     {
       "number": "4585",
-      "area": 70,
+      "area": 60,
       "mag_class": "B",
       "longitude": -48,
-      "latitude": 9,
+      "latitude": 10,
       "spots": 4,
       "position_factor": 0.755,
       "position_tomorrow": 0.6,
@@ -100,7 +100,7 @@
       "raw_capacity": 0.16,
       "growth_bonus": 1.0,
       "weighted_capacity": 0.1208,
-      "share": 0.3006,
+      "share": 0.3013,
       "is_dominant": false,
       "expected_m_contribution": 0.15,
       "m_probability": 0.14,
@@ -120,7 +120,7 @@
       "raw_capacity": 0.1,
       "growth_bonus": 1.0,
       "weighted_capacity": 0.0993,
-      "share": 0.2471,
+      "share": 0.2477,
       "is_dominant": false,
       "expected_m_contribution": 0.12,
       "m_probability": 0.116,
@@ -140,7 +140,7 @@
       "raw_capacity": 0.04,
       "growth_bonus": 1.0,
       "weighted_capacity": 0.0351,
-      "share": 0.0874,
+      "share": 0.0876,
       "is_dominant": false,
       "expected_m_contribution": 0.04,
       "m_probability": 0.043,
@@ -148,19 +148,13 @@
     }
   ],
   "xray": {
-    "flux": 3.186390529208438e-07,
-    "class": "B3.2",
-    "time": "2026-11-30T22:21:00Z"
+    "flux": 3.285052230239671e-07,
+    "class": "B3.3",
+    "time": "2026-11-30T23:20:00Z"
   },
   "solar_wind": null,
   "imf": null,
   "flare_counts": {
-    "2026-11-23": {
-      "B": 1,
-      "C": 0,
-      "M": 0,
-      "X": 0
-    },
     "2026-11-24": {
       "B": 1,
       "C": 0,
@@ -231,13 +225,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 3.186390529208438e-07
+    "flux": 3.285052230239671e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.20961987972259521
+      "flux": 0.2016739398241043
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -284,11 +278,11 @@
           4,
           24
         ],
-        "hardness_ratio": 0.00317,
+        "hardness_ratio": 0.00313,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "SOFTENING",
-        "summary": "System in RECOVERY (post-flare). Hardness 0.0032 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
+        "summary": "System in RECOVERY (post-flare). Hardness 0.0031 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
       },
       "recharge": {
         "by_class": {
@@ -353,7 +347,7 @@
         "peak_year": 2024,
         "peak_sigma": 0.847,
         "current_sigma": 0.91,
-        "current_year": 2026.91,
+        "current_year": 2026.92,
         "years_since_peak": 1,
         "recovery_rate_linear": 0.063,
         "recovery_timescale_years": 4.9,
