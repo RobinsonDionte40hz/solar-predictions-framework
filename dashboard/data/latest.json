@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T16:27:29.729150+00:00",
+  "timestamp": "2026-11-30T17:25:49.420974+00:00",
   "prediction": {
     "expected_m": 0.6,
     "m_range": [
@@ -40,11 +40,11 @@
   },
   "f107": 119.0,
   "hardness": {
-    "ratio": 0.01673,
+    "ratio": 0.02286,
     "state": "low",
     "pattern": "BUILDING",
-    "thermalization_index": 0.017,
-    "trend": 1.2203
+    "thermalization_index": 0.079,
+    "trend": 0.5055
   },
   "production": {
     "avg_m_per_day": 0.0,
@@ -72,7 +72,7 @@
       "mag_class": "B",
       "longitude": 28,
       "latitude": -8,
-      "spots": 11,
+      "spots": 8,
       "position_factor": 0.917,
       "position_tomorrow": 0.977,
       "improving": true,
@@ -92,7 +92,7 @@
       "mag_class": "B",
       "longitude": -48,
       "latitude": 9,
-      "spots": 3,
+      "spots": 4,
       "position_factor": 0.755,
       "position_tomorrow": 0.6,
       "improving": false,
@@ -148,9 +148,9 @@
     }
   ],
   "xray": {
-    "flux": 4.0604570017421793e-07,
-    "class": "B4.1",
-    "time": "2026-11-30T16:22:00Z"
+    "flux": 3.5018413768739265e-07,
+    "class": "B3.5",
+    "time": "2026-11-30T17:20:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -231,13 +231,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 4.0604570017421793e-07
+    "flux": 3.5018413768739265e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.2375083714723587
+      "flux": 0.20289045572280884
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -284,11 +284,11 @@
           6,
           24
         ],
-        "hardness_ratio": 0.01673,
-        "thermalization_index": 0.017,
-        "cycle_position": 0.02,
+        "hardness_ratio": 0.02286,
+        "thermalization_index": 0.079,
+        "cycle_position": 0.092,
         "pattern": "BUILDING",
-        "summary": "System CHARGING. Hardness 0.0167, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
+        "summary": "System CHARGING. Hardness 0.0229, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
       },
       "recharge": {
         "by_class": {
