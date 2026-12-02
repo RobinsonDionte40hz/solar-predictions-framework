@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T19:30:10.321778+00:00",
+  "timestamp": "2026-12-02T20:32:28.814062+00:00",
   "prediction": {
     "expected_m": 0.7,
     "m_range": [
@@ -40,15 +40,15 @@
   },
   "f107": 106.0,
   "hardness": {
-    "ratio": 0.01952,
+    "ratio": 0.01554,
     "state": "low",
     "pattern": "SOFTENING",
-    "thermalization_index": 0.045,
-    "trend": -0.4297
+    "thermalization_index": 0.005,
+    "trend": -0.4512
   },
   "production": {
     "avg_m_per_day": 0.1,
-    "avg_c_per_day": 1.9,
+    "avg_c_per_day": 2.1,
     "trend": "STABLE",
     "recent_3d": [
       0,
@@ -188,19 +188,13 @@
     }
   ],
   "xray": {
-    "flux": 7.27398742128571e-07,
-    "class": "B7.3",
-    "time": "2026-12-02T19:25:00Z"
+    "flux": 7.574448090963415e-07,
+    "class": "B7.6",
+    "time": "2026-12-02T20:26:00Z"
   },
   "solar_wind": null,
   "imf": null,
   "flare_counts": {
-    "2026-11-25": {
-      "B": 1,
-      "C": 0,
-      "M": 0,
-      "X": 0
-    },
     "2026-11-26": {
       "B": 8,
       "C": 0,
@@ -271,13 +265,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 7.27398742128571e-07
+    "flux": 7.574448090963415e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.2146793156862259
+      "flux": 0.1960090547800064
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -324,11 +318,11 @@
           4,
           24
         ],
-        "hardness_ratio": 0.01952,
-        "thermalization_index": 0.045,
-        "cycle_position": 0.053,
+        "hardness_ratio": 0.01554,
+        "thermalization_index": 0.005,
+        "cycle_position": 0.006,
         "pattern": "SOFTENING",
-        "summary": "System in RECOVERY (post-flare). Hardness 0.0195 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
+        "summary": "System in RECOVERY (post-flare). Hardness 0.0155 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
       },
       "recharge": {
         "by_class": {
