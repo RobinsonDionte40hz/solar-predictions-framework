@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T10:32:27.796248+00:00",
+  "timestamp": "2026-12-03T11:31:41.148749+00:00",
   "prediction": {
     "expected_m": 0.5,
     "m_range": [
@@ -40,15 +40,15 @@
   },
   "f107": 100.0,
   "hardness": {
-    "ratio": 0.00226,
+    "ratio": 0.01062,
     "state": "depleted",
     "pattern": "SOFTENING",
     "thermalization_index": 0.0,
-    "trend": -0.285
+    "trend": -0.4227
   },
   "production": {
     "avg_m_per_day": 0.2,
-    "avg_c_per_day": 3.0,
+    "avg_c_per_day": 3.1,
     "trend": "STABLE",
     "recent_3d": [
       0,
@@ -208,15 +208,15 @@
     }
   ],
   "xray": {
-    "flux": 6.294649779192696e-07,
-    "class": "B6.3",
-    "time": "2026-12-03T10:27:00Z"
+    "flux": 7.057078050820564e-07,
+    "class": "B7.1",
+    "time": "2026-12-03T11:27:00Z"
   },
   "solar_wind": null,
   "imf": null,
   "flare_counts": {
     "2026-11-26": {
-      "B": 3,
+      "B": 2,
       "C": 0,
       "M": 0,
       "X": 0
@@ -258,8 +258,8 @@
       "X": 0
     },
     "2026-12-03": {
-      "B": 0,
-      "C": 5,
+      "B": 1,
+      "C": 6,
       "M": 1,
       "X": 0
     }
@@ -291,13 +291,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 6.294649779192696e-07
+    "flux": 7.057078050820564e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.23745468258857727
+      "flux": 0.20328682661056519
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -344,11 +344,11 @@
           4,
           24
         ],
-        "hardness_ratio": 0.00226,
+        "hardness_ratio": 0.01062,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "SOFTENING",
-        "summary": "System in RECOVERY (post-flare). Hardness 0.0023 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
+        "summary": "System in RECOVERY (post-flare). Hardness 0.0106 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
       },
       "recharge": {
         "by_class": {
