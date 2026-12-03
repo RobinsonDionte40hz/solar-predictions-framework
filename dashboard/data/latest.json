@@ -1,35 +1,35 @@
 {
-  "timestamp": "2026-12-03T05:34:14.722869+00:00",
+  "timestamp": "2026-12-03T06:48:56.016437+00:00",
   "prediction": {
-    "expected_m": 1.1,
+    "expected_m": 0.6,
     "m_range": [
-      1,
-      2
+      0,
+      1
     ],
     "m_most_likely": 1,
-    "x_probability": 8.6,
+    "x_probability": 4.6,
     "c_range": [
-      4,
-      8
+      2,
+      6
     ],
     "primary_source": "AR4583",
     "primary_share_pct": 60.0,
     "topology_mode": "FOCUSED",
-    "energy_state": "MODERATE",
+    "energy_state": "LOW",
     "confidence": 0.45
   },
   "budget": {
-    "expected_m_per_day": 1.1,
-    "expected_x_prob": 0.086,
-    "expected_c_per_day": 6.0,
-    "energy_state": "MODERATE",
+    "expected_m_per_day": 0.6,
+    "expected_x_prob": 0.046,
+    "expected_c_per_day": 4.0,
+    "energy_state": "LOW",
     "confidence": 0.45,
     "estimator_agreement": "DIVERGENT",
-    "hardness_effect": 1.72,
+    "hardness_effect": 0.92,
     "components": {
       "sigma_log_est": 1.5,
       "f107_est": 0.1,
-      "production_est": 0.1
+      "production_est": 0.2
     }
   },
   "sigma_log": {
@@ -40,22 +40,22 @@
   },
   "f107": 100.0,
   "hardness": {
-    "ratio": 0.08787,
-    "state": "high",
+    "ratio": 0.01837,
+    "state": "low",
     "pattern": "BUILDING",
-    "thermalization_index": 0.729,
-    "trend": 3.3752
+    "thermalization_index": 0.034,
+    "trend": 2.0756
   },
   "production": {
-    "avg_m_per_day": 0.1,
-    "avg_c_per_day": 2.7,
+    "avg_m_per_day": 0.2,
+    "avg_c_per_day": 2.4,
     "trend": "STABLE",
     "recent_3d": [
       0,
-      0,
+      1,
       1
     ],
-    "total_m_7d": 1
+    "total_m_7d": 2
   },
   "topology": {
     "mode": "FOCUSED",
@@ -82,9 +82,9 @@
       "weighted_capacity": 0.411,
       "share": 0.604,
       "is_dominant": true,
-      "expected_m_contribution": 0.66,
-      "m_probability": 0.485,
-      "x_probability": 0.0519
+      "expected_m_contribution": 0.36,
+      "m_probability": 0.304,
+      "x_probability": 0.0278
     },
     {
       "number": "4584",
@@ -102,9 +102,9 @@
       "weighted_capacity": 0.1567,
       "share": 0.2303,
       "is_dominant": false,
-      "expected_m_contribution": 0.25,
-      "m_probability": 0.224,
-      "x_probability": 0.0198
+      "expected_m_contribution": 0.14,
+      "m_probability": 0.129,
+      "x_probability": 0.0106
     },
     {
       "number": "4587",
@@ -122,9 +122,9 @@
       "weighted_capacity": 0.0394,
       "share": 0.0579,
       "is_dominant": false,
-      "expected_m_contribution": 0.06,
-      "m_probability": 0.062,
-      "x_probability": 0.005
+      "expected_m_contribution": 0.03,
+      "m_probability": 0.034,
+      "x_probability": 0.0027
     },
     {
       "number": "4586",
@@ -142,9 +142,9 @@
       "weighted_capacity": 0.0294,
       "share": 0.0432,
       "is_dominant": false,
-      "expected_m_contribution": 0.05,
-      "m_probability": 0.046,
-      "x_probability": 0.0037
+      "expected_m_contribution": 0.03,
+      "m_probability": 0.026,
+      "x_probability": 0.002
     },
     {
       "number": "4588",
@@ -162,9 +162,9 @@
       "weighted_capacity": 0.0292,
       "share": 0.0429,
       "is_dominant": false,
-      "expected_m_contribution": 0.05,
-      "m_probability": 0.046,
-      "x_probability": 0.0037
+      "expected_m_contribution": 0.03,
+      "m_probability": 0.025,
+      "x_probability": 0.002
     },
     {
       "number": "4582",
@@ -182,9 +182,9 @@
       "weighted_capacity": 0.0148,
       "share": 0.0217,
       "is_dominant": false,
-      "expected_m_contribution": 0.02,
-      "m_probability": 0.024,
-      "x_probability": 0.0019
+      "expected_m_contribution": 0.01,
+      "m_probability": 0.013,
+      "x_probability": 0.001
     },
     {
       "number": "4585",
@@ -208,9 +208,9 @@
     }
   ],
   "xray": {
-    "flux": 5.28398322785506e-06,
-    "class": "C5.3",
-    "time": "2026-12-03T05:28:00Z"
+    "flux": 7.160638233472127e-07,
+    "class": "B7.2",
+    "time": "2026-12-03T06:43:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -256,6 +256,12 @@
       "C": 12,
       "M": 1,
       "X": 0
+    },
+    "2026-12-03": {
+      "B": 0,
+      "C": 0,
+      "M": 1,
+      "X": 0
     }
   },
   "recent_flares": [],
@@ -285,13 +291,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 5.28398322785506e-06
+    "flux": 7.160638233472127e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.18132129311561584
+      "flux": 0.19231857359409332
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -322,27 +328,27 @@
     },
     "meso": {
       "thermalization": {
-        "phase": "THRESHOLD",
+        "phase": "CHARGING",
         "phase_info": {
-          "description": "Maximum impedance mismatch. System near instability.",
-          "flare_risk": "HIGH-CRITICAL",
+          "description": "Energy accumulating. Impedance structure building.",
+          "flare_risk": "LOW-MODERATE",
           "typical_duration_hours": [
-            1,
-            8
+            6,
+            24
           ]
         },
-        "next_phase": "DISCHARGE",
-        "what_comes_next": "Recovery phase: after current flaring subsides, hardness will drop to near-thermal levels. System needs to recharge. But cascade flaring is possible during recovery.",
-        "flare_risk": "HIGH-CRITICAL",
+        "next_phase": "STORAGE",
+        "what_comes_next": "Approaching threshold: significant energy stored. If hardness exceeds 0.07, system enters pre-flare critical state.",
+        "flare_risk": "LOW-MODERATE",
         "estimated_hours_to_next_phase": [
-          1,
-          8
+          6,
+          24
         ],
-        "hardness_ratio": 0.08787,
-        "thermalization_index": 0.729,
-        "cycle_position": 0.857,
+        "hardness_ratio": 0.01837,
+        "thermalization_index": 0.034,
+        "cycle_position": 0.04,
         "pattern": "BUILDING",
-        "summary": "System at THRESHOLD. Hardness 0.0879 \u2014 maximum energy storage. Watch for softening signature: if hardness drops >20% from this level, major flare likely within 30-90 minutes."
+        "summary": "System CHARGING. Hardness 0.0184, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
       },
       "recharge": {
         "by_class": {
@@ -386,7 +392,7 @@
       },
       "confidence": 0.6,
       "horizon": "1-3 days",
-      "outlook": "System near threshold \u2014 significant flare activity likely within the next 6-24 hours. Watch for softening signature."
+      "outlook": "Energy accumulating (CHARGING). M-class recharge: NO_RECENT_DATA. X-class recharge: NO_RECENT_DATA. Activity likely to increase over the next 1-2 days."
     },
     "rotation": {
       "geometric_forecast": {
@@ -479,12 +485,12 @@
       "confidence": 0.7,
       "horizon": "months-years"
     },
-    "combined_outlook": "NEXT 6 HOURS (60% confidence):\n  Quiet. No recent significant activity to drive cascade.\n\nNEXT 1-3 DAYS (60% confidence):\n  Thermalization phase: THRESHOLD\n  Recovery phase: after current flaring subsides, hardness will drop to near-thermal levels. System needs to recharge. But cascade flaring is possible during recovery.\n  Recharge: X-class: no recent events (window open) | M-class: no recent events (window open) | C-class: no recent events (window open)\n\nROTATION RETURN (35% confidence):\n  No significant region returns predicted.\n\nCYCLE OUTLOOK (70% confidence):\n  \u03c3_log: 0.91 \u2192 ~1.5 (est. 2029)\n  Trend: RISING_TO_MINIMUM\n  2026: \u03c3_log \u2248 1.07 \u2014 MODERATE \u2014 regular M-class, occasional X-class (~1.0 M/day)\n  2027: \u03c3_log \u2248 1.22 \u2014 LOW-MODERATE \u2014 occasional M-class (~0.2 M/day)\n  2028: \u03c3_log \u2248 1.41 \u2014 LOW \u2014 rare M-class (~0.1 M/day)"
+    "combined_outlook": "NEXT 6 HOURS (60% confidence):\n  Quiet. No recent significant activity to drive cascade.\n\nNEXT 1-3 DAYS (60% confidence):\n  Thermalization phase: CHARGING\n  Approaching threshold: significant energy stored. If hardness exceeds 0.07, system enters pre-flare critical state.\n  Recharge: X-class: no recent events (window open) | M-class: no recent events (window open) | C-class: no recent events (window open)\n\nROTATION RETURN (35% confidence):\n  No significant region returns predicted.\n\nCYCLE OUTLOOK (70% confidence):\n  \u03c3_log: 0.91 \u2192 ~1.5 (est. 2029)\n  Trend: RISING_TO_MINIMUM\n  2026: \u03c3_log \u2248 1.07 \u2014 MODERATE \u2014 regular M-class, occasional X-class (~1.0 M/day)\n  2027: \u03c3_log \u2248 1.22 \u2014 LOW-MODERATE \u2014 occasional M-class (~0.2 M/day)\n  2028: \u03c3_log \u2248 1.41 \u2014 LOW \u2014 rare M-class (~0.1 M/day)"
   },
   "far_side_estimate": {
-    "system_budget": 1.1,
-    "earth_facing_output": 0.1,
-    "far_side_estimate": 1.0,
+    "system_budget": 0.6,
+    "earth_facing_output": 0.2,
+    "far_side_estimate": 0.4,
     "note": "System budget - observed = likely far-side activity"
   }
 }
