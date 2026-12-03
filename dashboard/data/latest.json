@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T22:31:00.510489+00:00",
+  "timestamp": "2026-12-03T23:29:40.667927+00:00",
   "prediction": {
     "expected_m": 0.5,
     "m_range": [
@@ -29,7 +29,7 @@
     "components": {
       "sigma_log_est": 1.5,
       "f107_est": 0.1,
-      "production_est": 0.2
+      "production_est": 0.3
     }
   },
   "sigma_log": {
@@ -40,15 +40,15 @@
   },
   "f107": 100.0,
   "hardness": {
-    "ratio": 0.0017,
+    "ratio": 0.01497,
     "state": "depleted",
     "pattern": "SOFTENING",
     "thermalization_index": 0.0,
-    "trend": -0.6924
+    "trend": -0.6912
   },
   "production": {
-    "avg_m_per_day": 0.2,
-    "avg_c_per_day": 3.2,
+    "avg_m_per_day": 0.3,
+    "avg_c_per_day": 3.7,
     "trend": "STABLE",
     "recent_3d": [
       0,
@@ -208,19 +208,13 @@
     }
   ],
   "xray": {
-    "flux": 5.875303372704366e-07,
-    "class": "B5.9",
-    "time": "2026-12-03T22:26:00Z"
+    "flux": 8.151325801009079e-07,
+    "class": "B8.2",
+    "time": "2026-12-03T23:24:00Z"
   },
   "solar_wind": null,
   "imf": null,
   "flare_counts": {
-    "2026-11-26": {
-      "B": 1,
-      "C": 0,
-      "M": 0,
-      "X": 0
-    },
     "2026-11-27": {
       "B": 7,
       "C": 3,
@@ -291,13 +285,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 5.875303372704366e-07
+    "flux": 8.151325801009079e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.22532440721988678
+      "flux": 0.20455951988697052
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -344,11 +338,11 @@
           4,
           24
         ],
-        "hardness_ratio": 0.0017,
+        "hardness_ratio": 0.01497,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "SOFTENING",
-        "summary": "System in RECOVERY (post-flare). Hardness 0.0017 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
+        "summary": "System in RECOVERY (post-flare). Hardness 0.0150 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
       },
       "recharge": {
         "by_class": {
@@ -489,8 +483,8 @@
   },
   "far_side_estimate": {
     "system_budget": 0.5,
-    "earth_facing_output": 0.2,
-    "far_side_estimate": 0.3,
+    "earth_facing_output": 0.3,
+    "far_side_estimate": 0.2,
     "note": "System budget - observed = likely far-side activity"
   }
 }
