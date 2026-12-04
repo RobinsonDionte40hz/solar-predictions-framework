@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T17:25:44.643915+00:00",
+  "timestamp": "2026-12-04T18:29:14.659511+00:00",
   "prediction": {
     "expected_m": 0.5,
     "m_range": [
@@ -40,15 +40,15 @@
   },
   "f107": 93.0,
   "hardness": {
-    "ratio": 0.01181,
+    "ratio": 0.00959,
     "state": "depleted",
     "pattern": "BUILDING",
     "thermalization_index": 0.0,
-    "trend": 0.399
+    "trend": 0.3907
   },
   "production": {
     "avg_m_per_day": 0.2,
-    "avg_c_per_day": 3.5,
+    "avg_c_per_day": 3.4,
     "trend": "STABLE",
     "recent_3d": [
       1,
@@ -61,18 +61,18 @@
     "mode": "DISTRIBUTED",
     "dominant_region": null,
     "n_active": 5,
-    "concentration": 0.2,
+    "concentration": 0.204,
     "has_complex": false,
-    "prime_zone_capacity": 0.441
+    "prime_zone_capacity": 0.449
   },
   "region_predictions": [
     {
       "number": "4584",
-      "area": 80,
+      "area": 60,
       "mag_class": "B",
       "longitude": -28,
-      "latitude": -12,
-      "spots": 5,
+      "latitude": -10,
+      "spots": 4,
       "position_factor": 0.917,
       "position_tomorrow": 0.819,
       "improving": false,
@@ -80,11 +80,11 @@
       "raw_capacity": 0.16,
       "growth_bonus": 1.0,
       "weighted_capacity": 0.1466,
-      "share": 0.2682,
+      "share": 0.2737,
       "is_dominant": false,
-      "expected_m_contribution": 0.13,
-      "m_probability": 0.125,
-      "x_probability": 0.0091
+      "expected_m_contribution": 0.14,
+      "m_probability": 0.128,
+      "x_probability": 0.0093
     },
     {
       "number": "4588",
@@ -92,7 +92,7 @@
       "mag_class": "B",
       "longitude": 57,
       "latitude": -12,
-      "spots": 3,
+      "spots": 5,
       "position_factor": 0.654,
       "position_tomorrow": 0.796,
       "improving": true,
@@ -100,31 +100,31 @@
       "raw_capacity": 0.2,
       "growth_bonus": 1.0,
       "weighted_capacity": 0.1307,
-      "share": 0.2391,
+      "share": 0.244,
       "is_dominant": false,
       "expected_m_contribution": 0.12,
-      "m_probability": 0.113,
-      "x_probability": 0.0081
+      "m_probability": 0.115,
+      "x_probability": 0.0083
     },
     {
       "number": "4589",
-      "area": 30,
+      "area": 50,
       "mag_class": "B",
-      "longitude": -23,
-      "latitude": -15,
-      "spots": 0,
-      "position_factor": 0.944,
-      "position_tomorrow": 0.861,
+      "longitude": -24,
+      "latitude": -16,
+      "spots": 6,
+      "position_factor": 0.939,
+      "position_tomorrow": 0.853,
       "improving": false,
       "growth_rate": 0.0,
       "raw_capacity": 0.1,
       "growth_bonus": 1.0,
-      "weighted_capacity": 0.0944,
-      "share": 0.1727,
+      "weighted_capacity": 0.0939,
+      "share": 0.1753,
       "is_dominant": false,
       "expected_m_contribution": 0.09,
-      "m_probability": 0.083,
-      "x_probability": 0.0059
+      "m_probability": 0.084,
+      "x_probability": 0.006
     },
     {
       "number": "4583",
@@ -140,51 +140,51 @@
       "raw_capacity": 0.16,
       "growth_bonus": 1.0,
       "weighted_capacity": 0.0898,
-      "share": 0.1643,
+      "share": 0.1677,
       "is_dominant": false,
       "expected_m_contribution": 0.08,
-      "m_probability": 0.079,
-      "x_probability": 0.0056
+      "m_probability": 0.08,
+      "x_probability": 0.0057
     },
     {
       "number": "4587",
-      "area": 110,
+      "area": 100,
       "mag_class": "A",
-      "longitude": 47,
-      "latitude": -5,
-      "spots": 2,
-      "position_factor": 0.765,
-      "position_tomorrow": 0.878,
+      "longitude": 46,
+      "latitude": -4,
+      "spots": 1,
+      "position_factor": 0.775,
+      "position_tomorrow": 0.886,
       "improving": true,
       "growth_rate": 0.0,
-      "raw_capacity": 0.08,
+      "raw_capacity": 0.064,
       "growth_bonus": 1.0,
-      "weighted_capacity": 0.0612,
-      "share": 0.112,
+      "weighted_capacity": 0.0496,
+      "share": 0.0926,
       "is_dominant": false,
-      "expected_m_contribution": 0.06,
-      "m_probability": 0.054,
-      "x_probability": 0.0038
+      "expected_m_contribution": 0.05,
+      "m_probability": 0.045,
+      "x_probability": 0.0031
     },
     {
       "number": "4586",
       "area": 0,
       "mag_class": "A",
-      "longitude": -65,
+      "longitude": -63,
       "latitude": -3,
       "spots": 0,
-      "position_factor": 0.547,
-      "position_tomorrow": 0.329,
+      "position_factor": 0.575,
+      "position_tomorrow": 0.367,
       "improving": false,
       "growth_rate": 0.0,
       "raw_capacity": 0.04,
       "growth_bonus": 1.0,
-      "weighted_capacity": 0.0219,
-      "share": 0.0401,
+      "weighted_capacity": 0.023,
+      "share": 0.0429,
       "is_dominant": false,
       "expected_m_contribution": 0.02,
-      "m_probability": 0.02,
-      "x_probability": 0.0014
+      "m_probability": 0.021,
+      "x_probability": 0.0015
     },
     {
       "number": "4582",
@@ -228,16 +228,16 @@
     }
   ],
   "xray": {
-    "flux": 6.327285291263252e-07,
+    "flux": 6.29681665031967e-07,
     "class": "B6.3",
-    "time": "2026-12-04T17:21:00Z"
+    "time": "2026-12-04T18:24:00Z"
   },
   "solar_wind": null,
   "imf": null,
   "flare_counts": {
     "2026-11-27": {
       "B": 0,
-      "C": 2,
+      "C": 1,
       "M": 0,
       "X": 0
     },
@@ -278,7 +278,7 @@
       "X": 0
     },
     "2026-12-04": {
-      "B": 3,
+      "B": 4,
       "C": 2,
       "M": 0,
       "X": 0
@@ -311,13 +311,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 6.327285291263252e-07
+    "flux": 6.29681665031967e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.21772737801074982
+      "flux": 0.21127185225486755
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -364,11 +364,11 @@
           6,
           48
         ],
-        "hardness_ratio": 0.01181,
+        "hardness_ratio": 0.00959,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "BUILDING",
-        "summary": "System at EQUILIBRIUM. Hardness 0.0118 (near black body thermal). Minimal stored energy. Must charge before next significant activity."
+        "summary": "System at EQUILIBRIUM. Hardness 0.0096 (near black body thermal). Minimal stored energy. Must charge before next significant activity."
       },
       "recharge": {
         "by_class": {
