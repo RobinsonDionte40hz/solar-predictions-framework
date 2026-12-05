@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T12:30:11.675570+00:00",
+  "timestamp": "2026-12-05T13:25:35.127613+00:00",
   "prediction": {
     "expected_m": 0.7,
     "m_range": [
@@ -44,7 +44,7 @@
     "state": "low",
     "pattern": "SOFTENING",
     "thermalization_index": 0.001,
-    "trend": -0.3982
+    "trend": -0.3756
   },
   "production": {
     "avg_m_per_day": 0.2,
@@ -210,7 +210,7 @@
   "xray": {
     "flux": 0.0,
     "class": "N/A",
-    "time": "2026-12-05T12:24:00Z"
+    "time": "2026-12-05T13:19:00Z"
   },
   "solar_wind": null,
   "imf": null,
