@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T03:28:00.598009+00:00",
+  "timestamp": "2026-12-05T04:27:24.564169+00:00",
   "prediction": {
     "expected_m": 0.6,
     "m_range": [
@@ -40,15 +40,15 @@
   },
   "f107": 89.0,
   "hardness": {
-    "ratio": 0.02084,
+    "ratio": 0.0246,
     "state": "low",
     "pattern": "BUILDING",
-    "thermalization_index": 0.058,
-    "trend": 2.0951
+    "thermalization_index": 0.096,
+    "trend": 0.9047
   },
   "production": {
     "avg_m_per_day": 0.3,
-    "avg_c_per_day": 4.0,
+    "avg_c_per_day": 3.9,
     "trend": "STABLE",
     "recent_3d": [
       1,
@@ -228,16 +228,16 @@
     }
   ],
   "xray": {
-    "flux": 5.702554517483804e-07,
-    "class": "B5.7",
-    "time": "2026-12-05T03:23:00Z"
+    "flux": 5.606376021205506e-07,
+    "class": "B5.6",
+    "time": "2026-12-05T04:22:00Z"
   },
   "solar_wind": null,
   "imf": null,
   "flare_counts": {
     "2026-11-28": {
       "B": 2,
-      "C": 1,
+      "C": 0,
       "M": 0,
       "X": 0
     },
@@ -305,13 +305,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 5.702554517483804e-07
+    "flux": 5.606376021205506e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.2092917263507843
+      "flux": 0.20215922594070435
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -358,11 +358,11 @@
           6,
           24
         ],
-        "hardness_ratio": 0.02084,
-        "thermalization_index": 0.058,
-        "cycle_position": 0.069,
+        "hardness_ratio": 0.0246,
+        "thermalization_index": 0.096,
+        "cycle_position": 0.113,
         "pattern": "BUILDING",
-        "summary": "System CHARGING. Hardness 0.0208, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
+        "summary": "System CHARGING. Hardness 0.0246, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
       },
       "recharge": {
         "by_class": {
