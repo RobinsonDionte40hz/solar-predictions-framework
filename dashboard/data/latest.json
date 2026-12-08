@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T14:26:44.907503+00:00",
+  "timestamp": "2026-12-08T15:26:35.802549+00:00",
   "prediction": {
     "expected_m": 1.0,
     "m_range": [
@@ -40,15 +40,15 @@
   },
   "f107": 92.0,
   "hardness": {
-    "ratio": 0.0459,
+    "ratio": 0.04121,
     "state": "elevated",
     "pattern": "BUILDING",
-    "thermalization_index": 0.309,
-    "trend": 0.1488
+    "thermalization_index": 0.262,
+    "trend": 0.8309
   },
   "production": {
     "avg_m_per_day": 0.2,
-    "avg_c_per_day": 4.2,
+    "avg_c_per_day": 4.4,
     "trend": "STABLE",
     "recent_3d": [
       0,
@@ -168,9 +168,9 @@
     }
   ],
   "xray": {
-    "flux": 7.938778594507312e-07,
-    "class": "B7.9",
-    "time": "2026-12-08T14:21:00Z"
+    "flux": 1.3036527661824948e-06,
+    "class": "C1.3",
+    "time": "2026-12-08T15:21:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -218,8 +218,8 @@
       "X": 0
     },
     "2026-12-08": {
-      "B": 2,
-      "C": 1,
+      "B": 3,
+      "C": 2,
       "M": 0,
       "X": 0
     }
@@ -251,13 +251,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 7.938778594507312e-07
+    "flux": 1.3036527661824948e-06
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.19594243168830872
+      "flux": 0.20836801826953888
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -304,11 +304,11 @@
           4,
           18
         ],
-        "hardness_ratio": 0.0459,
-        "thermalization_index": 0.309,
-        "cycle_position": 0.364,
+        "hardness_ratio": 0.04121,
+        "thermalization_index": 0.262,
+        "cycle_position": 0.308,
         "pattern": "BUILDING",
-        "summary": "System in STORAGE. Hardness 0.0459 \u2014 significant stored energy. Approaching threshold. Moderate-high flare risk."
+        "summary": "System in STORAGE. Hardness 0.0412 \u2014 significant stored energy. Approaching threshold. Moderate-high flare risk."
       },
       "recharge": {
         "by_class": {
