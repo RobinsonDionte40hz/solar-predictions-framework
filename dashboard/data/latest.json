@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T16:31:00.067119+00:00",
+  "timestamp": "2026-12-09T17:27:33.981898+00:00",
   "prediction": {
     "expected_m": 0.6,
     "m_range": [
@@ -40,15 +40,15 @@
   },
   "f107": 89.0,
   "hardness": {
-    "ratio": 0.02212,
+    "ratio": 0.02241,
     "state": "low",
     "pattern": "BUILDING",
-    "thermalization_index": 0.071,
-    "trend": 0.3668
+    "thermalization_index": 0.074,
+    "trend": 0.3992
   },
   "production": {
     "avg_m_per_day": 0.1,
-    "avg_c_per_day": 3.6,
+    "avg_c_per_day": 3.5,
     "trend": "STABLE",
     "recent_3d": [
       0,
@@ -168,16 +168,16 @@
     }
   ],
   "xray": {
-    "flux": 5.744522582062928e-07,
-    "class": "B5.7",
-    "time": "2026-12-09T16:26:00Z"
+    "flux": 4.459679416868312e-07,
+    "class": "B4.5",
+    "time": "2026-12-09T17:22:00Z"
   },
   "solar_wind": null,
   "imf": null,
   "flare_counts": {
     "2026-12-02": {
       "B": 0,
-      "C": 6,
+      "C": 5,
       "M": 0,
       "X": 0
     },
@@ -251,13 +251,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 5.744522582062928e-07
+    "flux": 4.459679416868312e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.19418120384216309
+      "flux": 0.19059625267982483
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -304,11 +304,11 @@
           6,
           24
         ],
-        "hardness_ratio": 0.02212,
-        "thermalization_index": 0.071,
-        "cycle_position": 0.084,
+        "hardness_ratio": 0.02241,
+        "thermalization_index": 0.074,
+        "cycle_position": 0.087,
         "pattern": "BUILDING",
-        "summary": "System CHARGING. Hardness 0.0221, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
+        "summary": "System CHARGING. Hardness 0.0224, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
       },
       "recharge": {
         "by_class": {
