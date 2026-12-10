@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T01:34:12.629935+00:00",
+  "timestamp": "2026-12-10T02:36:13.358647+00:00",
   "prediction": {
     "expected_m": 0.5,
     "m_range": [
@@ -40,15 +40,15 @@
   },
   "f107": 91.0,
   "hardness": {
-    "ratio": 0.00243,
+    "ratio": 0.00624,
     "state": "depleted",
     "pattern": "SOFTENING",
     "thermalization_index": 0.0,
-    "trend": -0.6751
+    "trend": -0.649
   },
   "production": {
     "avg_m_per_day": 0.1,
-    "avg_c_per_day": 3.3,
+    "avg_c_per_day": 2.9,
     "trend": "STABLE",
     "recent_3d": [
       0,
@@ -168,9 +168,9 @@
     }
   ],
   "xray": {
-    "flux": 4.209433939195151e-07,
-    "class": "B4.2",
-    "time": "2026-12-10T01:29:00Z"
+    "flux": 4.372170110400475e-07,
+    "class": "B4.4",
+    "time": "2026-12-10T02:31:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -216,6 +216,12 @@
       "C": 3,
       "M": 0,
       "X": 0
+    },
+    "2026-12-10": {
+      "B": 1,
+      "C": 0,
+      "M": 0,
+      "X": 0
     }
   },
   "recent_flares": [],
@@ -245,13 +251,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 4.209433939195151e-07
+    "flux": 4.372170110400475e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.19945591688156128
+      "flux": 0.23992310464382172
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -298,11 +304,11 @@
           4,
           24
         ],
-        "hardness_ratio": 0.00243,
+        "hardness_ratio": 0.00624,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "SOFTENING",
-        "summary": "System in RECOVERY (post-flare). Hardness 0.0024 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
+        "summary": "System in RECOVERY (post-flare). Hardness 0.0062 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
       },
       "recharge": {
         "by_class": {
