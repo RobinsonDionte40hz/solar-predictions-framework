@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T22:28:34.677803+00:00",
+  "timestamp": "2026-12-10T23:27:58.026926+00:00",
   "prediction": {
     "expected_m": 0.5,
     "m_range": [
@@ -40,15 +40,15 @@
   },
   "f107": 91.0,
   "hardness": {
-    "ratio": 0.00872,
+    "ratio": 0.00245,
     "state": "depleted",
     "pattern": "SOFTENING",
     "thermalization_index": 0.0,
-    "trend": -0.4932
+    "trend": -0.3835
   },
   "production": {
     "avg_m_per_day": 0.0,
-    "avg_c_per_day": 2.5,
+    "avg_c_per_day": 2.6,
     "trend": "STABLE",
     "recent_3d": [
       0,
@@ -148,9 +148,9 @@
     }
   ],
   "xray": {
-    "flux": 7.551969929409097e-07,
-    "class": "B7.6",
-    "time": "2026-12-10T22:22:00Z"
+    "flux": 5.388473596212862e-07,
+    "class": "B5.4",
+    "time": "2026-12-10T23:21:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -199,7 +199,7 @@
     },
     "2026-12-10": {
       "B": 1,
-      "C": 4,
+      "C": 5,
       "M": 0,
       "X": 0
     }
@@ -231,13 +231,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 7.551969929409097e-07
+    "flux": 5.388473596212862e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.22186854481697083
+      "flux": 0.22109995782375336
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -284,11 +284,11 @@
           4,
           24
         ],
-        "hardness_ratio": 0.00872,
+        "hardness_ratio": 0.00245,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "SOFTENING",
-        "summary": "System in RECOVERY (post-flare). Hardness 0.0087 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
+        "summary": "System in RECOVERY (post-flare). Hardness 0.0024 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
       },
       "recharge": {
         "by_class": {
