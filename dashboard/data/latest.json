@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T18:33:17.425674+00:00",
+  "timestamp": "2026-12-10T19:27:38.526727+00:00",
   "prediction": {
     "expected_m": 0.6,
     "m_range": [
@@ -40,15 +40,15 @@
   },
   "f107": 91.0,
   "hardness": {
-    "ratio": 0.02424,
+    "ratio": 0.02056,
     "state": "low",
     "pattern": "BUILDING",
-    "thermalization_index": 0.092,
-    "trend": 0.5656
+    "thermalization_index": 0.056,
+    "trend": 0.41
   },
   "production": {
     "avg_m_per_day": 0.0,
-    "avg_c_per_day": 2.5,
+    "avg_c_per_day": 2.6,
     "trend": "STABLE",
     "recent_3d": [
       0,
@@ -148,9 +148,9 @@
     }
   ],
   "xray": {
-    "flux": 8.433483458247792e-07,
-    "class": "B8.4",
-    "time": "2026-12-10T18:28:00Z"
+    "flux": 6.630013444919314e-07,
+    "class": "B6.6",
+    "time": "2026-12-10T19:22:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -199,7 +199,7 @@
     },
     "2026-12-10": {
       "B": 1,
-      "C": 3,
+      "C": 4,
       "M": 0,
       "X": 0
     }
@@ -231,13 +231,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 8.433483458247792e-07
+    "flux": 6.630013444919314e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.20816485583782196
+      "flux": 0.2328980416059494
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -284,11 +284,11 @@
           6,
           24
         ],
-        "hardness_ratio": 0.02424,
-        "thermalization_index": 0.092,
-        "cycle_position": 0.109,
+        "hardness_ratio": 0.02056,
+        "thermalization_index": 0.056,
+        "cycle_position": 0.065,
         "pattern": "BUILDING",
-        "summary": "System CHARGING. Hardness 0.0242, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
+        "summary": "System CHARGING. Hardness 0.0206, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
       },
       "recharge": {
         "by_class": {
