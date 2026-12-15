@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T19:26:38.416699+00:00",
+  "timestamp": "2026-12-15T20:29:28.296832+00:00",
   "prediction": {
     "expected_m": 0.5,
     "m_range": [
@@ -12,8 +12,8 @@
       2,
       6
     ],
-    "primary_source": "AR4592",
-    "primary_share_pct": 71.0,
+    "primary_source": "AR4593",
+    "primary_share_pct": 59.0,
     "topology_mode": "FOCUSED",
     "energy_state": "LOW",
     "confidence": 0.45
@@ -40,11 +40,11 @@
   },
   "f107": 111.0,
   "hardness": {
-    "ratio": 0.00288,
+    "ratio": 0.00347,
     "state": "depleted",
     "pattern": "SOFTENING",
     "thermalization_index": 0.0,
-    "trend": -0.1781
+    "trend": -0.2462
   },
   "production": {
     "avg_m_per_day": 0.0,
@@ -59,20 +59,40 @@
   },
   "topology": {
     "mode": "FOCUSED",
-    "dominant_region": "4592",
-    "n_active": 2,
-    "concentration": 0.569,
+    "dominant_region": "4593",
+    "n_active": 3,
+    "concentration": 0.463,
     "has_complex": false,
-    "prime_zone_capacity": 0.713
+    "prime_zone_capacity": 0.337
   },
   "region_predictions": [
+    {
+      "number": "4593",
+      "area": 20,
+      "mag_class": "B",
+      "longitude": 57,
+      "latitude": -19,
+      "spots": 3,
+      "position_factor": 0.654,
+      "position_tomorrow": 0.796,
+      "improving": true,
+      "growth_rate": 0.0,
+      "raw_capacity": 0.1,
+      "growth_bonus": 1.0,
+      "weighted_capacity": 0.0654,
+      "share": 0.5881,
+      "is_dominant": true,
+      "expected_m_contribution": 0.29,
+      "m_probability": 0.255,
+      "x_probability": 0.02
+    },
     {
       "number": "4592",
       "area": 20,
       "mag_class": "A",
       "longitude": 24,
-      "latitude": 17,
-      "spots": 2,
+      "latitude": 18,
+      "spots": 1,
       "position_factor": 0.939,
       "position_tomorrow": 0.988,
       "improving": true,
@@ -80,31 +100,31 @@
       "raw_capacity": 0.04,
       "growth_bonus": 1.0,
       "weighted_capacity": 0.0375,
-      "share": 0.7129,
-      "is_dominant": true,
-      "expected_m_contribution": 0.36,
-      "m_probability": 0.3,
-      "x_probability": 0.02
+      "share": 0.3372,
+      "is_dominant": false,
+      "expected_m_contribution": 0.17,
+      "m_probability": 0.155,
+      "x_probability": 0.0128
     },
     {
       "number": "4588",
       "area": 10,
       "mag_class": "B",
-      "longitude": -87,
+      "longitude": -89,
       "latitude": -11,
       "spots": 4,
-      "position_factor": 0.127,
+      "position_factor": 0.059,
       "position_tomorrow": 0.0,
       "improving": false,
       "growth_rate": 0.0,
       "raw_capacity": 0.1,
       "growth_bonus": 1.0,
-      "weighted_capacity": 0.0127,
-      "share": 0.2414,
+      "weighted_capacity": 0.0059,
+      "share": 0.0531,
       "is_dominant": false,
-      "expected_m_contribution": 0.12,
-      "m_probability": 0.114,
-      "x_probability": 0.0092
+      "expected_m_contribution": 0.03,
+      "m_probability": 0.026,
+      "x_probability": 0.002
     },
     {
       "number": "4591",
@@ -120,11 +140,11 @@
       "raw_capacity": 0.04,
       "growth_bonus": 1.0,
       "weighted_capacity": 0.0024,
-      "share": 0.0456,
+      "share": 0.0216,
       "is_dominant": false,
-      "expected_m_contribution": 0.02,
-      "m_probability": 0.023,
-      "x_probability": 0.0017
+      "expected_m_contribution": 0.01,
+      "m_probability": 0.011,
+      "x_probability": 0.0008
     },
     {
       "number": "4587",
@@ -148,9 +168,9 @@
     }
   ],
   "xray": {
-    "flux": 3.756182707093103e-07,
-    "class": "B3.8",
-    "time": "2026-12-15T19:21:00Z"
+    "flux": 4.3294184592923557e-07,
+    "class": "B4.3",
+    "time": "2026-12-15T20:25:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -225,13 +245,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 3.756182707093103e-07
+    "flux": 4.3294184592923557e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.23537710309028625
+      "flux": 0.2515715956687927
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -278,11 +298,11 @@
           4,
           24
         ],
-        "hardness_ratio": 0.00288,
+        "hardness_ratio": 0.00347,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "SOFTENING",
-        "summary": "System in RECOVERY (post-flare). Hardness 0.0029 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
+        "summary": "System in RECOVERY (post-flare). Hardness 0.0035 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
       },
       "recharge": {
         "by_class": {
