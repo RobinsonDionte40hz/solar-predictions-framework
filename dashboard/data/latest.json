@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-15T05:31:38.472099+00:00",
+  "timestamp": "2026-12-15T06:43:20.352374+00:00",
   "prediction": {
-    "expected_m": 0.6,
+    "expected_m": 0.8,
     "m_range": [
       0,
       1
     ],
     "m_most_likely": 1,
-    "x_probability": 4.6,
+    "x_probability": 5.7,
     "c_range": [
       3,
       7
@@ -19,13 +19,13 @@
     "confidence": 0.45
   },
   "budget": {
-    "expected_m_per_day": 0.6,
-    "expected_x_prob": 0.046,
+    "expected_m_per_day": 0.8,
+    "expected_x_prob": 0.057,
     "expected_c_per_day": 5.0,
     "energy_state": "LOW",
     "confidence": 0.45,
     "estimator_agreement": "DIVERGENT",
-    "hardness_effect": 0.92,
+    "hardness_effect": 1.15,
     "components": {
       "sigma_log_est": 1.5,
       "f107_est": 0.3,
@@ -40,11 +40,11 @@
   },
   "f107": 111.0,
   "hardness": {
-    "ratio": 0.02208,
-    "state": "low",
+    "ratio": 0.02793,
+    "state": "moderate",
     "pattern": "BUILDING",
-    "thermalization_index": 0.071,
-    "trend": 3.9263
+    "thermalization_index": 0.129,
+    "trend": 4.6902
   },
   "production": {
     "avg_m_per_day": 0.0,
@@ -82,8 +82,8 @@
       "weighted_capacity": 0.0375,
       "share": 0.7129,
       "is_dominant": true,
-      "expected_m_contribution": 0.43,
-      "m_probability": 0.348,
+      "expected_m_contribution": 0.57,
+      "m_probability": 0.435,
       "x_probability": 0.02
     },
     {
@@ -102,9 +102,9 @@
       "weighted_capacity": 0.0127,
       "share": 0.2414,
       "is_dominant": false,
-      "expected_m_contribution": 0.14,
-      "m_probability": 0.135,
-      "x_probability": 0.0111
+      "expected_m_contribution": 0.19,
+      "m_probability": 0.176,
+      "x_probability": 0.0138
     },
     {
       "number": "4591",
@@ -122,9 +122,9 @@
       "weighted_capacity": 0.0024,
       "share": 0.0456,
       "is_dominant": false,
-      "expected_m_contribution": 0.03,
-      "m_probability": 0.027,
-      "x_probability": 0.0021
+      "expected_m_contribution": 0.04,
+      "m_probability": 0.036,
+      "x_probability": 0.0026
     },
     {
       "number": "4587",
@@ -148,15 +148,15 @@
     }
   ],
   "xray": {
-    "flux": 3.726683246441098e-07,
-    "class": "B3.7",
-    "time": "2026-12-15T05:26:00Z"
+    "flux": 6.375256589308265e-07,
+    "class": "B6.4",
+    "time": "2026-12-15T06:38:00Z"
   },
   "solar_wind": null,
   "imf": null,
   "flare_counts": {
     "2026-12-08": {
-      "B": 3,
+      "B": 2,
       "C": 1,
       "M": 0,
       "X": 0
@@ -231,13 +231,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 3.726683246441098e-07
+    "flux": 6.375256589308265e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.24424371123313904
+      "flux": 0.23224133253097534
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -284,11 +284,11 @@
           6,
           24
         ],
-        "hardness_ratio": 0.02208,
-        "thermalization_index": 0.071,
-        "cycle_position": 0.083,
+        "hardness_ratio": 0.02793,
+        "thermalization_index": 0.129,
+        "cycle_position": 0.152,
         "pattern": "BUILDING",
-        "summary": "System CHARGING. Hardness 0.0221, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
+        "summary": "System CHARGING. Hardness 0.0279, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
       },
       "recharge": {
         "by_class": {
@@ -428,9 +428,9 @@
     "combined_outlook": "NEXT 6 HOURS (60% confidence):\n  Quiet. No recent significant activity to drive cascade.\n\nNEXT 1-3 DAYS (60% confidence):\n  Thermalization phase: CHARGING\n  Approaching threshold: significant energy stored. If hardness exceeds 0.07, system enters pre-flare critical state.\n  Recharge: X-class: no recent events (window open) | M-class: no recent events (window open) | C-class: no recent events (window open)\n\nROTATION RETURN (35% confidence):\n  No significant region returns predicted.\n\nCYCLE OUTLOOK (70% confidence):\n  \u03c3_log: 0.91 \u2192 ~1.5 (est. 2029)\n  Trend: RISING_TO_MINIMUM\n  2026: \u03c3_log \u2248 1.07 \u2014 MODERATE \u2014 regular M-class, occasional X-class (~1.0 M/day)\n  2027: \u03c3_log \u2248 1.22 \u2014 LOW-MODERATE \u2014 occasional M-class (~0.2 M/day)\n  2028: \u03c3_log \u2248 1.41 \u2014 LOW \u2014 rare M-class (~0.1 M/day)"
   },
   "far_side_estimate": {
-    "system_budget": 0.6,
+    "system_budget": 0.8,
     "earth_facing_output": 0,
-    "far_side_estimate": 0.6,
+    "far_side_estimate": 0.8,
     "note": "System budget - observed = likely far-side activity"
   }
 }
