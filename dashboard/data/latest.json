@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T22:25:12.805630+00:00",
+  "timestamp": "2026-12-16T23:24:35.975463+00:00",
   "prediction": {
     "expected_m": 0.7,
     "m_range": [
@@ -40,15 +40,15 @@
   },
   "f107": 122.0,
   "hardness": {
-    "ratio": 0.00442,
+    "ratio": 0.00354,
     "state": "depleted",
     "pattern": "SOFTENING",
     "thermalization_index": 0.0,
-    "trend": -0.7424
+    "trend": -0.5194
   },
   "production": {
     "avg_m_per_day": 0.0,
-    "avg_c_per_day": 1.9,
+    "avg_c_per_day": 2.1,
     "trend": "STABLE",
     "recent_3d": [
       0,
@@ -148,19 +148,13 @@
     }
   ],
   "xray": {
-    "flux": 2.2393339804693824e-07,
-    "class": "B2.2",
-    "time": "2026-12-16T22:21:00Z"
+    "flux": 2.8159206522104796e-07,
+    "class": "B2.8",
+    "time": "2026-12-16T23:19:00Z"
   },
   "solar_wind": null,
   "imf": null,
   "flare_counts": {
-    "2026-12-09": {
-      "B": 1,
-      "C": 0,
-      "M": 0,
-      "X": 0
-    },
     "2026-12-10": {
       "B": 1,
       "C": 5,
@@ -231,13 +225,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 2.2393339804693824e-07
+    "flux": 2.8159206522104796e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.2371705323457718
+      "flux": 0.2141653150320053
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -284,11 +278,11 @@
           4,
           24
         ],
-        "hardness_ratio": 0.00442,
+        "hardness_ratio": 0.00354,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "SOFTENING",
-        "summary": "System in RECOVERY (post-flare). Hardness 0.0044 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
+        "summary": "System in RECOVERY (post-flare). Hardness 0.0035 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
       },
       "recharge": {
         "by_class": {
