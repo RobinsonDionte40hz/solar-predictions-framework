@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T05:26:12.635655+00:00",
+  "timestamp": "2026-12-17T06:33:08.234035+00:00",
   "prediction": {
     "expected_m": 1.0,
     "m_range": [
@@ -12,8 +12,8 @@
       4,
       8
     ],
-    "primary_source": "AR4592",
-    "primary_share_pct": 52.0,
+    "primary_source": "AR4593",
+    "primary_share_pct": 69.0,
     "topology_mode": "FOCUSED",
     "energy_state": "MODERATE",
     "confidence": 0.45
@@ -40,11 +40,11 @@
   },
   "f107": 124.0,
   "hardness": {
-    "ratio": 0.02998,
+    "ratio": 0.02965,
     "state": "moderate",
     "pattern": "BUILDING",
-    "thermalization_index": 0.15,
-    "trend": 6.8238
+    "thermalization_index": 0.147,
+    "trend": 6.3977
   },
   "production": {
     "avg_m_per_day": 0.0,
@@ -59,58 +59,58 @@
   },
   "topology": {
     "mode": "FOCUSED",
-    "dominant_region": "4592",
+    "dominant_region": "4593",
     "n_active": 2,
-    "concentration": 0.501,
+    "concentration": 0.574,
     "has_complex": false,
     "prime_zone_capacity": 1.0
   },
   "region_predictions": [
     {
+      "number": "4593",
+      "area": 40,
+      "mag_class": "B",
+      "longitude": 31,
+      "latitude": -18,
+      "spots": 9,
+      "position_factor": 0.898,
+      "position_tomorrow": 0.966,
+      "improving": true,
+      "growth_rate": 0.0,
+      "raw_capacity": 0.1,
+      "growth_bonus": 1.0,
+      "weighted_capacity": 0.0898,
+      "share": 0.6918,
+      "is_dominant": true,
+      "expected_m_contribution": 0.69,
+      "m_probability": 0.499,
+      "x_probability": 0.02
+    },
+    {
       "number": "4592",
       "area": 10,
       "mag_class": "A",
-      "longitude": -4,
-      "latitude": 18,
+      "longitude": -2,
+      "latitude": 17,
       "spots": 1,
-      "position_factor": 0.998,
-      "position_tomorrow": 0.968,
+      "position_factor": 1.0,
+      "position_tomorrow": 0.975,
       "improving": false,
       "growth_rate": 0.0,
       "raw_capacity": 0.04,
       "growth_bonus": 1.0,
-      "weighted_capacity": 0.0399,
-      "share": 0.5243,
-      "is_dominant": true,
-      "expected_m_contribution": 0.52,
-      "m_probability": 0.408,
-      "x_probability": 0.02
-    },
-    {
-      "number": "4593",
-      "area": 20,
-      "mag_class": "A",
-      "longitude": 30,
-      "latitude": -17,
-      "spots": 6,
-      "position_factor": 0.904,
-      "position_tomorrow": 0.97,
-      "improving": true,
-      "growth_rate": 0.0,
-      "raw_capacity": 0.04,
-      "growth_bonus": 1.0,
-      "weighted_capacity": 0.0362,
-      "share": 0.4757,
-      "is_dominant": true,
-      "expected_m_contribution": 0.48,
-      "m_probability": 0.379,
-      "x_probability": 0.02
+      "weighted_capacity": 0.04,
+      "share": 0.3082,
+      "is_dominant": false,
+      "expected_m_contribution": 0.31,
+      "m_probability": 0.265,
+      "x_probability": 0.0176
     }
   ],
   "xray": {
-    "flux": 2.802582343974791e-07,
-    "class": "B2.8",
-    "time": "2026-12-17T05:21:00Z"
+    "flux": 3.283688272404106e-07,
+    "class": "B3.3",
+    "time": "2026-12-17T06:27:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -185,13 +185,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 2.802582343974791e-07
+    "flux": 3.283688272404106e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.21476484835147858
+      "flux": 0.20450536906719208
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -238,11 +238,11 @@
           6,
           24
         ],
-        "hardness_ratio": 0.02998,
-        "thermalization_index": 0.15,
-        "cycle_position": 0.176,
+        "hardness_ratio": 0.02965,
+        "thermalization_index": 0.147,
+        "cycle_position": 0.172,
         "pattern": "BUILDING",
-        "summary": "System CHARGING. Hardness 0.0300, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
+        "summary": "System CHARGING. Hardness 0.0296, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
       },
       "recharge": {
         "by_class": {
