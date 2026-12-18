@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T20:25:24.186184+00:00",
+  "timestamp": "2026-12-18T21:25:06.923851+00:00",
   "prediction": {
     "expected_m": 0.7,
     "m_range": [
@@ -40,11 +40,11 @@
   },
   "f107": 129.0,
   "hardness": {
-    "ratio": 0.00607,
+    "ratio": 0.0061,
     "state": "depleted",
     "pattern": "SOFTENING",
     "thermalization_index": 0.0,
-    "trend": -0.1041
+    "trend": -0.2185
   },
   "production": {
     "avg_m_per_day": 0.0,
@@ -148,9 +148,9 @@
     }
   ],
   "xray": {
-    "flux": 1.631728707707225e-07,
-    "class": "B1.6",
-    "time": "2026-12-18T20:20:00Z"
+    "flux": 2.0333190775545518e-07,
+    "class": "B2.0",
+    "time": "2026-12-18T21:19:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -225,13 +225,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 1.631728707707225e-07
+    "flux": 2.0333190775545518e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.21370795369148254
+      "flux": 0.24065043032169342
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -278,7 +278,7 @@
           4,
           24
         ],
-        "hardness_ratio": 0.00607,
+        "hardness_ratio": 0.0061,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "SOFTENING",
