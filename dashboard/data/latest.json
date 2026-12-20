@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T13:28:16.324259+00:00",
+  "timestamp": "2026-12-20T14:27:05.148882+00:00",
   "prediction": {
     "expected_m": 0.9,
     "m_range": [
@@ -40,15 +40,15 @@
   },
   "f107": 141.0,
   "hardness": {
-    "ratio": 0.01746,
+    "ratio": 0.01882,
     "state": "low",
     "pattern": "SOFTENING",
-    "thermalization_index": 0.025,
-    "trend": -0.4663
+    "thermalization_index": 0.038,
+    "trend": -0.5781
   },
   "production": {
     "avg_m_per_day": 0.0,
-    "avg_c_per_day": 0.8,
+    "avg_c_per_day": 0.7,
     "trend": "STABLE",
     "recent_3d": [
       0,
@@ -148,16 +148,16 @@
     }
   ],
   "xray": {
-    "flux": 9.177616533406763e-08,
-    "class": "A9.2",
-    "time": "2026-12-20T13:23:00Z"
+    "flux": 9.910796450185444e-08,
+    "class": "A9.9",
+    "time": "2026-12-20T14:22:00Z"
   },
   "solar_wind": null,
   "imf": null,
   "flare_counts": {
     "2026-12-13": {
       "B": 1,
-      "C": 5,
+      "C": 4,
       "M": 0,
       "X": 0
     },
@@ -219,13 +219,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 9.177616533406763e-08
+    "flux": 9.910796450185444e-08
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.2151956856250763
+      "flux": 0.18926219642162323
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -272,11 +272,11 @@
           4,
           24
         ],
-        "hardness_ratio": 0.01746,
-        "thermalization_index": 0.025,
-        "cycle_position": 0.029,
+        "hardness_ratio": 0.01882,
+        "thermalization_index": 0.038,
+        "cycle_position": 0.045,
         "pattern": "SOFTENING",
-        "summary": "System in RECOVERY (post-flare). Hardness 0.0175 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
+        "summary": "System in RECOVERY (post-flare). Hardness 0.0188 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
       },
       "recharge": {
         "by_class": {
