@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T22:25:25.690909+00:00",
+  "timestamp": "2026-12-20T23:25:40.850685+00:00",
   "prediction": {
     "expected_m": 0.7,
     "m_range": [
@@ -40,15 +40,15 @@
   },
   "f107": 141.0,
   "hardness": {
-    "ratio": 0.01055,
+    "ratio": 0.0109,
     "state": "depleted",
     "pattern": "SOFTENING",
     "thermalization_index": 0.0,
-    "trend": -0.4974
+    "trend": -0.3496
   },
   "production": {
     "avg_m_per_day": 0.0,
-    "avg_c_per_day": 0.3,
+    "avg_c_per_day": 0.2,
     "trend": "STABLE",
     "recent_3d": [
       0,
@@ -148,16 +148,16 @@
     }
   ],
   "xray": {
-    "flux": 9.601946260318073e-08,
-    "class": "A9.6",
-    "time": "2026-12-20T22:20:00Z"
+    "flux": 9.084807572889986e-08,
+    "class": "A9.1",
+    "time": "2026-12-20T23:20:00Z"
   },
   "solar_wind": null,
   "imf": null,
   "flare_counts": {
     "2026-12-13": {
       "B": 0,
-      "C": 2,
+      "C": 1,
       "M": 0,
       "X": 0
     },
@@ -219,13 +219,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 9.601946260318073e-08
+    "flux": 9.084807572889986e-08
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.21277692914009094
+      "flux": 0.2298368215560913
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -272,11 +272,11 @@
           4,
           24
         ],
-        "hardness_ratio": 0.01055,
+        "hardness_ratio": 0.0109,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "SOFTENING",
-        "summary": "System in RECOVERY (post-flare). Hardness 0.0106 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
+        "summary": "System in RECOVERY (post-flare). Hardness 0.0109 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
       },
       "recharge": {
         "by_class": {
