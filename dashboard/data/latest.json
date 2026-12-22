@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T18:27:54.778043+00:00",
+  "timestamp": "2026-12-22T19:25:51.037037+00:00",
   "prediction": {
     "expected_m": 0.7,
     "m_range": [
@@ -40,11 +40,11 @@
   },
   "f107": 132.0,
   "hardness": {
-    "ratio": 0.01099,
+    "ratio": 0.00827,
     "state": "depleted",
     "pattern": "SOFTENING",
     "thermalization_index": 0.0,
-    "trend": -0.1875
+    "trend": -0.2153
   },
   "production": {
     "avg_m_per_day": 0.0,
@@ -68,11 +68,11 @@
   "region_predictions": [
     {
       "number": "4593",
-      "area": 50,
+      "area": 40,
       "mag_class": "B",
       "longitude": -36,
       "latitude": -15,
-      "spots": 7,
+      "spots": 5,
       "position_factor": 0.862,
       "position_tomorrow": 0.742,
       "improving": false,
@@ -148,9 +148,9 @@
     }
   ],
   "xray": {
-    "flux": 2.0067602690687636e-07,
-    "class": "B2.0",
-    "time": "2026-12-22T18:23:00Z"
+    "flux": 2.101240141882954e-07,
+    "class": "B2.1",
+    "time": "2026-12-22T19:20:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -219,13 +219,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 2.0067602690687636e-07
+    "flux": 2.101240141882954e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.24425406754016876
+      "flux": 0.2077910304069519
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -272,11 +272,11 @@
           4,
           24
         ],
-        "hardness_ratio": 0.01099,
+        "hardness_ratio": 0.00827,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "SOFTENING",
-        "summary": "System in RECOVERY (post-flare). Hardness 0.0110 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
+        "summary": "System in RECOVERY (post-flare). Hardness 0.0083 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
       },
       "recharge": {
         "by_class": {
