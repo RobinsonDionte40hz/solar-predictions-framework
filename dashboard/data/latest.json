@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T15:27:03.518891+00:00",
+  "timestamp": "2026-12-22T16:26:49.478344+00:00",
   "prediction": {
     "expected_m": 0.6,
     "m_range": [
@@ -40,11 +40,11 @@
   },
   "f107": 132.0,
   "hardness": {
-    "ratio": 0.00655,
+    "ratio": 0.00547,
     "state": "depleted",
     "pattern": "BUILDING",
     "thermalization_index": 0.0,
-    "trend": 0.1074
+    "trend": 0.4147
   },
   "production": {
     "avg_m_per_day": 0.0,
@@ -148,9 +148,9 @@
     }
   ],
   "xray": {
-    "flux": 1.8575714477719885e-07,
-    "class": "B1.9",
-    "time": "2026-12-22T15:21:00Z"
+    "flux": 1.835167466879284e-07,
+    "class": "B1.8",
+    "time": "2026-12-22T16:21:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -219,13 +219,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 1.8575714477719885e-07
+    "flux": 1.835167466879284e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.2204706072807312
+      "flux": 0.2509981393814087
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -272,11 +272,11 @@
           6,
           48
         ],
-        "hardness_ratio": 0.00655,
+        "hardness_ratio": 0.00547,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "BUILDING",
-        "summary": "System at EQUILIBRIUM. Hardness 0.0066 (near black body thermal). Minimal stored energy. Must charge before next significant activity."
+        "summary": "System at EQUILIBRIUM. Hardness 0.0055 (near black body thermal). Minimal stored energy. Must charge before next significant activity."
       },
       "recharge": {
         "by_class": {
