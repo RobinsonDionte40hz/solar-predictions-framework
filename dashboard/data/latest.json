@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T14:25:40.048404+00:00",
+  "timestamp": "2026-12-24T15:26:42.887394+00:00",
   "prediction": {
     "expected_m": 0.7,
     "m_range": [
@@ -40,11 +40,11 @@
   },
   "f107": 118.0,
   "hardness": {
-    "ratio": 0.0153,
+    "ratio": 0.02217,
     "state": "low",
     "pattern": "SOFTENING",
-    "thermalization_index": 0.003,
-    "trend": -0.416
+    "thermalization_index": 0.072,
+    "trend": -0.3803
   },
   "production": {
     "avg_m_per_day": 0.0,
@@ -168,9 +168,9 @@
     }
   ],
   "xray": {
-    "flux": 3.5831448030876345e-07,
-    "class": "B3.6",
-    "time": "2026-12-24T14:20:00Z"
+    "flux": 3.9475744983974437e-07,
+    "class": "B3.9",
+    "time": "2026-12-24T15:22:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -239,13 +239,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 3.5831448030876345e-07
+    "flux": 3.9475744983974437e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.23259450495243073
+      "flux": 0.18300774693489075
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -292,11 +292,11 @@
           4,
           24
         ],
-        "hardness_ratio": 0.0153,
-        "thermalization_index": 0.003,
-        "cycle_position": 0.004,
+        "hardness_ratio": 0.02217,
+        "thermalization_index": 0.072,
+        "cycle_position": 0.084,
         "pattern": "SOFTENING",
-        "summary": "System in RECOVERY (post-flare). Hardness 0.0153 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
+        "summary": "System in RECOVERY (post-flare). Hardness 0.0222 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
       },
       "recharge": {
         "by_class": {
