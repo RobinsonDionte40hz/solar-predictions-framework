@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T04:28:03.428829+00:00",
+  "timestamp": "2026-12-25T05:26:42.198639+00:00",
   "prediction": {
     "expected_m": 1.6,
     "m_range": [
@@ -40,11 +40,11 @@
   },
   "f107": 131.0,
   "hardness": {
-    "ratio": 0.07702,
+    "ratio": 0.0839,
     "state": "high",
     "pattern": "BUILDING",
-    "thermalization_index": 0.62,
-    "trend": 11.1806
+    "thermalization_index": 0.689,
+    "trend": 19.8409
   },
   "production": {
     "avg_m_per_day": 0.0,
@@ -148,9 +148,9 @@
     }
   ],
   "xray": {
-    "flux": 2.801204459501605e-07,
-    "class": "B2.8",
-    "time": "2026-12-25T04:23:00Z"
+    "flux": 2.721593261867383e-07,
+    "class": "B2.7",
+    "time": "2026-12-25T05:22:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -213,13 +213,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 2.801204459501605e-07
+    "flux": 2.721593261867383e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.182347372174263
+      "flux": 0.22943876683712006
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -266,11 +266,11 @@
           1,
           8
         ],
-        "hardness_ratio": 0.07702,
-        "thermalization_index": 0.62,
-        "cycle_position": 0.73,
+        "hardness_ratio": 0.0839,
+        "thermalization_index": 0.689,
+        "cycle_position": 0.811,
         "pattern": "BUILDING",
-        "summary": "System at THRESHOLD. Hardness 0.0770 \u2014 maximum energy storage. Watch for softening signature: if hardness drops >20% from this level, major flare likely within 30-90 minutes."
+        "summary": "System at THRESHOLD. Hardness 0.0839 \u2014 maximum energy storage. Watch for softening signature: if hardness drops >20% from this level, major flare likely within 30-90 minutes."
       },
       "recharge": {
         "by_class": {
