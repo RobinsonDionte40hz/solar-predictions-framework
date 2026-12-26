@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T12:28:42.773614+00:00",
+  "timestamp": "2026-12-26T13:25:10.330263+00:00",
   "prediction": {
     "expected_m": 1.1,
     "m_range": [
@@ -40,11 +40,11 @@
   },
   "f107": 121.0,
   "hardness": {
-    "ratio": 0.0316,
+    "ratio": 0.03338,
     "state": "moderate",
     "pattern": "SOFTENING",
-    "thermalization_index": 0.166,
-    "trend": -0.1935
+    "thermalization_index": 0.184,
+    "trend": -0.2363
   },
   "production": {
     "avg_m_per_day": 0.0,
@@ -208,9 +208,9 @@
     }
   ],
   "xray": {
-    "flux": 5.925560344621772e-07,
-    "class": "B5.9",
-    "time": "2026-12-26T12:22:00Z"
+    "flux": 6.180702598612697e-07,
+    "class": "B6.2",
+    "time": "2026-12-26T13:20:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -279,13 +279,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 5.925560344621772e-07
+    "flux": 6.180702598612697e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.2398042380809784
+      "flux": 0.2558687627315521
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -332,11 +332,11 @@
           6,
           24
         ],
-        "hardness_ratio": 0.0316,
-        "thermalization_index": 0.166,
-        "cycle_position": 0.195,
+        "hardness_ratio": 0.03338,
+        "thermalization_index": 0.184,
+        "cycle_position": 0.216,
         "pattern": "SOFTENING",
-        "summary": "System CHARGING. Hardness 0.0316, trend SOFTENING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
+        "summary": "System CHARGING. Hardness 0.0334, trend SOFTENING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
       },
       "recharge": {
         "by_class": {
@@ -401,7 +401,7 @@
         "peak_year": 2024,
         "peak_sigma": 0.847,
         "current_sigma": 0.91,
-        "current_year": 2026.98,
+        "current_year": 2026.99,
         "years_since_peak": 1,
         "recovery_rate_linear": 0.063,
         "recovery_timescale_years": 4.9,
