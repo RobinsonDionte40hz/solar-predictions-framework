@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T07:27:17.405493+00:00",
+  "timestamp": "2026-12-29T08:29:00.272576+00:00",
   "prediction": {
     "expected_m": 0.8,
     "m_range": [
@@ -40,11 +40,11 @@
   },
   "f107": 116.0,
   "hardness": {
-    "ratio": 0.03652,
+    "ratio": 0.03314,
     "state": "moderate",
     "pattern": "BUILDING",
-    "thermalization_index": 0.215,
-    "trend": 4.243
+    "thermalization_index": 0.181,
+    "trend": 1.5158
   },
   "production": {
     "avg_m_per_day": 0.0,
@@ -228,9 +228,9 @@
     }
   ],
   "xray": {
-    "flux": 3.5501614092936506e-07,
-    "class": "B3.6",
-    "time": "2026-12-29T07:22:00Z"
+    "flux": 4.1204975786968134e-07,
+    "class": "B4.1",
+    "time": "2026-12-29T08:23:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -311,13 +311,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 3.5501614092936506e-07
+    "flux": 4.1204975786968134e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.25716081261634827
+      "flux": 0.21099123358726501
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -364,11 +364,11 @@
           6,
           24
         ],
-        "hardness_ratio": 0.03652,
-        "thermalization_index": 0.215,
-        "cycle_position": 0.253,
+        "hardness_ratio": 0.03314,
+        "thermalization_index": 0.181,
+        "cycle_position": 0.213,
         "pattern": "BUILDING",
-        "summary": "System CHARGING. Hardness 0.0365, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
+        "summary": "System CHARGING. Hardness 0.0331, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
       },
       "recharge": {
         "by_class": {
