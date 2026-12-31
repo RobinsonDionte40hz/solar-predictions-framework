@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T12:30:11.910458+00:00",
+  "timestamp": "2026-12-31T13:26:43.539551+00:00",
   "prediction": {
     "expected_m": 0.5,
     "m_range": [
@@ -40,11 +40,11 @@
   },
   "f107": 111.0,
   "hardness": {
-    "ratio": 0.00921,
+    "ratio": 0.00832,
     "state": "depleted",
     "pattern": "SOFTENING",
     "thermalization_index": 0.0,
-    "trend": -0.6471
+    "trend": -0.5719
   },
   "production": {
     "avg_m_per_day": 0.0,
@@ -148,11 +148,11 @@
     },
     {
       "number": "4604",
-      "area": 20,
+      "area": 10,
       "mag_class": "A",
       "longitude": -10,
       "latitude": -12,
-      "spots": 3,
+      "spots": 1,
       "position_factor": 0.989,
       "position_tomorrow": 0.943,
       "improving": false,
@@ -248,9 +248,9 @@
     }
   ],
   "xray": {
-    "flux": 6.729162578267278e-07,
-    "class": "B6.7",
-    "time": "2026-12-31T12:25:00Z"
+    "flux": 5.639647042698925e-07,
+    "class": "B5.6",
+    "time": "2026-12-31T13:22:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -325,13 +325,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 6.729162578267278e-07
+    "flux": 5.639647042698925e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.20630432665348053
+      "flux": 0.2300233244895935
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -378,11 +378,11 @@
           4,
           24
         ],
-        "hardness_ratio": 0.00921,
+        "hardness_ratio": 0.00832,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "SOFTENING",
-        "summary": "System in RECOVERY (post-flare). Hardness 0.0092 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
+        "summary": "System in RECOVERY (post-flare). Hardness 0.0083 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
       },
       "recharge": {
         "by_class": {
