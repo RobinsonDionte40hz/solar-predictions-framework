@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T10:26:23.850363+00:00",
+  "timestamp": "2026-12-31T11:25:36.378651+00:00",
   "prediction": {
     "expected_m": 0.5,
     "m_range": [
@@ -40,15 +40,15 @@
   },
   "f107": 111.0,
   "hardness": {
-    "ratio": 0.01319,
+    "ratio": 0.00252,
     "state": "depleted",
     "pattern": "SOFTENING",
     "thermalization_index": 0.0,
-    "trend": -0.6787
+    "trend": -0.627
   },
   "production": {
     "avg_m_per_day": 0.0,
-    "avg_c_per_day": 3.0,
+    "avg_c_per_day": 3.4,
     "trend": "STABLE",
     "recent_3d": [
       0,
@@ -248,19 +248,13 @@
     }
   ],
   "xray": {
-    "flux": 6.212008543116099e-07,
-    "class": "B6.2",
-    "time": "2026-12-31T10:21:00Z"
+    "flux": 6.814462381043995e-07,
+    "class": "B6.8",
+    "time": "2026-12-31T11:20:00Z"
   },
   "solar_wind": null,
   "imf": null,
   "flare_counts": {
-    "2026-12-24": {
-      "B": 0,
-      "C": 1,
-      "M": 0,
-      "X": 0
-    },
     "2026-12-25": {
       "B": 4,
       "C": 0,
@@ -299,7 +293,7 @@
     },
     "2026-12-31": {
       "B": 0,
-      "C": 2,
+      "C": 3,
       "M": 0,
       "X": 0
     }
@@ -331,13 +325,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 6.212008543116099e-07
+    "flux": 6.814462381043995e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.181076318025589
+      "flux": 0.21473470330238342
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -384,11 +378,11 @@
           4,
           24
         ],
-        "hardness_ratio": 0.01319,
+        "hardness_ratio": 0.00252,
         "thermalization_index": 0.0,
         "cycle_position": 0.0,
         "pattern": "SOFTENING",
-        "summary": "System in RECOVERY (post-flare). Hardness 0.0132 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
+        "summary": "System in RECOVERY (post-flare). Hardness 0.0025 (near thermal baseline). Energy depleted \u2014 recharging required before next significant event. Estimated ~4-24h in this phase."
       },
       "recharge": {
         "by_class": {
