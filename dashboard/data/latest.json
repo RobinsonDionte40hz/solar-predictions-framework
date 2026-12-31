@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T06:36:03.448510+00:00",
+  "timestamp": "2026-12-31T07:26:08.202365+00:00",
   "prediction": {
     "expected_m": 0.8,
     "m_range": [
@@ -40,11 +40,11 @@
   },
   "f107": 111.0,
   "hardness": {
-    "ratio": 0.04,
+    "ratio": 0.0374,
     "state": "moderate",
     "pattern": "BUILDING",
-    "thermalization_index": 0.25,
-    "trend": 1.0531
+    "thermalization_index": 0.224,
+    "trend": 3.3629
   },
   "production": {
     "avg_m_per_day": 0.0,
@@ -127,15 +127,15 @@
       "x_probability": 0.0067
     },
     {
-      "number": "4601",
+      "number": "4599",
       "area": 10,
       "mag_class": "A",
-      "longitude": 18,
-      "latitude": 7,
-      "spots": 2,
+      "longitude": -18,
+      "latitude": -4,
+      "spots": 1,
       "position_factor": 0.965,
-      "position_tomorrow": 0.998,
-      "improving": true,
+      "position_tomorrow": 0.896,
+      "improving": false,
       "growth_rate": 0.0,
       "raw_capacity": 0.04,
       "growth_bonus": 1.0,
@@ -147,15 +147,15 @@
       "x_probability": 0.0065
     },
     {
-      "number": "4599",
+      "number": "4601",
       "area": 10,
       "mag_class": "A",
-      "longitude": -18,
-      "latitude": -4,
-      "spots": 1,
+      "longitude": 18,
+      "latitude": 7,
+      "spots": 2,
       "position_factor": 0.965,
-      "position_tomorrow": 0.896,
-      "improving": false,
+      "position_tomorrow": 0.998,
+      "improving": true,
       "growth_rate": 0.0,
       "raw_capacity": 0.04,
       "growth_bonus": 1.0,
@@ -248,9 +248,9 @@
     }
   ],
   "xray": {
-    "flux": 7.539322268712567e-07,
-    "class": "B7.5",
-    "time": "2026-12-31T06:31:00Z"
+    "flux": 6.100097493799694e-07,
+    "class": "B6.1",
+    "time": "2026-12-31T07:21:00Z"
   },
   "solar_wind": null,
   "imf": null,
@@ -331,13 +331,13 @@
   "r_scale": {
     "scale": "R0",
     "label": "NONE",
-    "flux": 7.539322268712567e-07
+    "flux": 6.100097493799694e-07
   },
   "proton_environment": {
     "current": {
       "scale": "S0",
       "label": "NONE",
-      "flux": 0.17030571401119232
+      "flux": 0.21178865432739258
     },
     "trend": "BACKGROUND",
     "forecast": {
@@ -368,27 +368,27 @@
     },
     "meso": {
       "thermalization": {
-        "phase": "STORAGE",
+        "phase": "CHARGING",
         "phase_info": {
-          "description": "Significant stored energy. Magnetic structure complex.",
-          "flare_risk": "MODERATE",
+          "description": "Energy accumulating. Impedance structure building.",
+          "flare_risk": "LOW-MODERATE",
           "typical_duration_hours": [
-            4,
-            18
+            6,
+            24
           ]
         },
-        "next_phase": "THRESHOLD",
-        "what_comes_next": "Discharge imminent: watch for SOFTENING signature. When hardness drops from this elevated level, major flare likely within 30-90 minutes of the minimum.",
-        "flare_risk": "MODERATE",
+        "next_phase": "STORAGE",
+        "what_comes_next": "Approaching threshold: significant energy stored. If hardness exceeds 0.07, system enters pre-flare critical state.",
+        "flare_risk": "LOW-MODERATE",
         "estimated_hours_to_next_phase": [
-          4,
-          18
+          6,
+          24
         ],
-        "hardness_ratio": 0.04,
-        "thermalization_index": 0.25,
-        "cycle_position": 0.294,
+        "hardness_ratio": 0.0374,
+        "thermalization_index": 0.224,
+        "cycle_position": 0.264,
         "pattern": "BUILDING",
-        "summary": "System in STORAGE. Hardness 0.0400 \u2014 significant stored energy. Approaching threshold. Moderate-high flare risk."
+        "summary": "System CHARGING. Hardness 0.0374, trend BUILDING. Energy accumulating in active regions. Estimated 6-24h to storage/threshold."
       },
       "recharge": {
         "by_class": {
@@ -432,7 +432,7 @@
       },
       "confidence": 0.6,
       "horizon": "1-3 days",
-      "outlook": "Energy accumulating (STORAGE). M-class recharge: NO_RECENT_DATA. X-class recharge: NO_RECENT_DATA. Activity likely to increase over the next 1-2 days."
+      "outlook": "Energy accumulating (CHARGING). M-class recharge: NO_RECENT_DATA. X-class recharge: NO_RECENT_DATA. Activity likely to increase over the next 1-2 days."
     },
     "rotation": {
       "geometric_forecast": {
@@ -525,7 +525,7 @@
       "confidence": 0.7,
       "horizon": "months-years"
     },
-    "combined_outlook": "NEXT 6 HOURS (60% confidence):\n  Quiet. No recent significant activity to drive cascade.\n\nNEXT 1-3 DAYS (60% confidence):\n  Thermalization phase: STORAGE\n  Discharge imminent: watch for SOFTENING signature. When hardness drops from this elevated level, major flare likely within 30-90 minutes of the minimum.\n  Recharge: X-class: no recent events (window open) | M-class: no recent events (window open) | C-class: no recent events (window open)\n\nROTATION RETURN (35% confidence):\n  No significant region returns predicted.\n\nCYCLE OUTLOOK (70% confidence):\n  \u03c3_log: 0.91 \u2192 ~1.5 (est. 2029)\n  Trend: RISING_TO_MINIMUM\n  2026: \u03c3_log \u2248 1.07 \u2014 MODERATE \u2014 regular M-class, occasional X-class (~1.0 M/day)\n  2027: \u03c3_log \u2248 1.22 \u2014 LOW-MODERATE \u2014 occasional M-class (~0.2 M/day)\n  2028: \u03c3_log \u2248 1.41 \u2014 LOW \u2014 rare M-class (~0.1 M/day)"
+    "combined_outlook": "NEXT 6 HOURS (60% confidence):\n  Quiet. No recent significant activity to drive cascade.\n\nNEXT 1-3 DAYS (60% confidence):\n  Thermalization phase: CHARGING\n  Approaching threshold: significant energy stored. If hardness exceeds 0.07, system enters pre-flare critical state.\n  Recharge: X-class: no recent events (window open) | M-class: no recent events (window open) | C-class: no recent events (window open)\n\nROTATION RETURN (35% confidence):\n  No significant region returns predicted.\n\nCYCLE OUTLOOK (70% confidence):\n  \u03c3_log: 0.91 \u2192 ~1.5 (est. 2029)\n  Trend: RISING_TO_MINIMUM\n  2026: \u03c3_log \u2248 1.07 \u2014 MODERATE \u2014 regular M-class, occasional X-class (~1.0 M/day)\n  2027: \u03c3_log \u2248 1.22 \u2014 LOW-MODERATE \u2014 occasional M-class (~0.2 M/day)\n  2028: \u03c3_log \u2248 1.41 \u2014 LOW \u2014 rare M-class (~0.1 M/day)"
   },
   "far_side_estimate": {
     "system_budget": 0.8,
